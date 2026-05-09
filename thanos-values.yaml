@@ -1,0 +1,15 @@
+prometheus:
+  prometheusSpec:
+    externalLabels:
+      cluster: main-cluster
+      
+    thanos:
+      objectStorageConfig:
+        existingSecret:
+          name: thanos-objstore-config
+          key: objstore.yml
+grafana:
+  persistence:
+    enabled: true
+    type: pvc
+    existingClaim: prometheus-grafana
