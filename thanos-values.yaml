@@ -4,10 +4,7 @@ prometheus:
       cluster: main-cluster
       
     thanos:
-      objectStorageConfig:
-        existingSecret:
-          name: thanos-objstore-config
-          key: objstore.yml
+      version: v0.39.2
 grafana:
   persistence:
     enabled: true
